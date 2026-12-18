@@ -1,6 +1,6 @@
 # Hi, I'm Jaime 👋
 
-Full Stack Developer based in Barranquilla, Colombia. I don't marry a tool — I marry the problem.
+Full Stack Developer based in Barranquilla, Colombia. I marry the problem, not the solution.
 
 I build the digital ecosystem for the 7 radio stations of Organización Radial Olímpica:
 - Multi-brand mobile apps in React Native (14 apps on the App Store and Google Play)
